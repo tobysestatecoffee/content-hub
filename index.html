@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toby's Estate Coffee Roasters | Brand Hub - Content Hub</title>
+    <meta name="description"
+        content="Explore our coffee philosophy through a series of dedicated videos designed for our international licensee partners.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400..900;1,400..900&display=swap"
+        rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="global.css">
+
+    <!-- Favicon (inline SVG) -->
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎥</text></svg>">
+
+    <script type="text/javascript" src="https://www.dropbox.com/static/api/2/dropins.js" id="dropboxjs"
+        data-app-key="psmrcl6q82vjutq"></script>
+
+    <style>
+        .embed-container {
+            background: var(--bg-card);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            border: 1px solid var(--border-subtle);
+            box-shadow: var(--shadow-card);
+            margin-top: 2rem;
+            transition: all var(--transition-base);
+            width: 100%;
+        }
+
+        .embed-container:hover {
+            border-color: var(--accent);
+            box-shadow: var(--shadow-card-hover);
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ── Brand Navigation Bar ────────────────────────────────────────── -->
+    <header class="brand-bar" role="banner">
+        <div class="brand-bar-inner">
+            <div class="brand-logo-group">
+                <img src="logo.png" alt="Toby's Estate Coffee" class="brand-logo">
+                <span class="brand-resource-text"><span class="brand-resource-divider">|</span> Brand Hub</span>
+            </div>
+
+            <button class="hamburger-menu" id="hamburger-menu" aria-label="Toggle Navigation" aria-expanded="false">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+
+            <nav class="brand-nav" id="brand-nav" aria-label="Resource pages">
+                <a href="https://tobysestatecoffee.github.io/design-templates/" class="brand-nav-link">
+                    <span class="nav-icon">📐</span>
+                    Design Templates
+                </a>
+                <a href="https://tobysestatecoffee.github.io/recipe-guides/" class="brand-nav-link">
+                    <span class="nav-icon">☕</span>
+                    Cafè Recipes
+                </a>
+                <a href="https://tobysestatecoffee.github.io/content-hub/" class="brand-nav-link active"
+                    aria-current="page">
+                    <span class="nav-icon">🎥</span>
+                    Content Hub
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ── Page Hero ─────────────────────────────────────────────────────── -->
+    <section class="page-hero">
+        <div class="page-hero-inner">
+            <div class="hero-text">
+                <h1 class="page-title">Content Hub</h1>
+                <p class="page-subtitle">Dropbox folder of campaign and other marketing materials</p>
+            </div>
+        </div>
+    </section>
+
+    <main class="main-content" role="main">
+
+        <div class="embed-container">
+            <a href="https://www.dropbox.com/scl/fo/5vx9pzm2wqat5kmesqslt/AP3oRZsTd0w87f3AVDFBOS0?rlkey=06hizkvlbs1z50ecraay3tpha&st=ewy4pd56&dl=0"
+                class="dropbox-embed" data-width="100%" data-height="650px"></a>
+        </div>
+    </main>
+
+    <!-- ── Footer ─────────────────────────────────────────────────────── -->
+    <footer class="site-footer" role="contentinfo">
+        &copy; 2026 Toby's Estate Coffee Roasters. All rights reserved.
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const hamburgerMenu = document.getElementById('hamburger-menu');
+            const brandNav = document.getElementById('brand-nav');
+            if (hamburgerMenu && brandNav) {
+                hamburgerMenu.addEventListener('click', () => {
+                    const isActive = brandNav.classList.toggle('active');
+                    hamburgerMenu.classList.toggle('active');
+                    hamburgerMenu.setAttribute('aria-expanded', isActive);
+                });
+            }
+        });
+    </script>
+</body>
+
+</html>
